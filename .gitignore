@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Large speech model (download it, see README)
+vosk-model*/
+
+# Generated at runtime
+logs/
+scripts/
+
+# Secrets
+.env
+Keys/
+sk.py
+
+# OS / editor
+.vscode/
+Thumbs.db
+desktop.ini
